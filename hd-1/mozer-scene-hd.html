@@ -1,0 +1,12 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MOZER GROUP</title><style>html,body{margin:0;width:var(--mozer-width,100vw);height:var(--mozer-height,100vh);overflow:hidden;background:transparent!important;color:#1d1d1b}
+*{box-sizing:border-box}
+main,#stage{position:relative;width:var(--mozer-width,100vw);height:var(--mozer-height,100vh);min-height:0;overflow:hidden;background:transparent!important}
+canvas{display:block;outline:none;touch-action:pan-y}
+#labels{position:absolute;inset:0;pointer-events:none}
+#core-label,.brand{position:absolute;display:flex;align-items:center;justify-content:center;transform:translate(-50%,-50%);pointer-events:none}
+.logo{display:block;max-width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+#cinema-vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 58% 42%,transparent 42%,rgba(32,25,15,.17) 100%);opacity:var(--mozer-vignette,.5)}
+@media(prefers-reduced-motion:reduce){canvas{transition:none}}
+
+.brand{pointer-events:auto;border-radius:50%;text-decoration:none;cursor:pointer}.brand:focus-visible{outline:2px solid #a48b43;outline-offset:3px}
+</style><link rel="preload" href="assets/mozer-v2/studio.bin" as="fetch" crossorigin><link rel="preload" href="assets/mozer-v2/logos/logo-0.svg" as="image"><link rel="preload" href="assets/mozer-v2/logos/logo-1.svg" as="image"><link rel="preload" href="assets/mozer-v2/logos/logo-2.svg" as="image"><link rel="preload" href="assets/mozer-v2/logos/logo-3.svg" as="image"><script src="assets/mozer-v2/init.js" defer></script><script src="assets/mozer-v2/three-r180.js" defer></script><script src="assets/mozer-v2/scene-hd.js" defer></script></head><body><main aria-label="Анимированная молекула MOZER GROUP"><div id="stage"><div id="labels"><div id="core-label"><img class="logo logo-core" src="assets/mozer-v2/logos/logo-4.png" alt="MOZER GROUP" draggable="false"></div></div></div><div id="cinema-vignette" aria-hidden="true"></div></main></body></html>
